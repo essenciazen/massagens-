@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Essência Zen | Massoterapia & Saúde</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+    </style>
+</head>
+<body class="bg-stone-50 text-stone-800 antialiased selection:bg-amber-200 selection:text-amber-900">
+
+    <!-- HEADER / NAVEGAÇÃO -->
+    <header class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-stone-200 transition-all">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <div class="flex items-center space-x-2">
+                <a href="#" class="text-2xl font-extrabold tracking-tight text-amber-800">Essência<span class="text-emerald-700">Zen</span></a>
+            </div>
+
+            <nav class="hidden md:flex items-center space-x-8 text-sm font-medium text-stone-600">
+                <a href="#beneficios" class="hover:text-amber-800 transition-colors">Benefícios</a>
+                <a href="#tecnicas" class="hover:text-amber-800 transition-colors">Técnicas</a>
+                <a href="#sobre" class="hover:text-amber-800 transition-colors">Sobre Mim</a>
+                <a href="#depoimentos" class="hover:text-amber-800 transition-colors">Avaliações</a>
+                <a href="#cadastro" class="hover:text-amber-800 transition-colors">Cadastro</a>
+                <a href="#faq" class="hover:text-amber-800 transition-colors">Dúvidas</a>
+            </nav>
+
+            <div class="flex items-center space-x-4">
+                <a href="#cadastro" class="bg-amber-800 hover:bg-amber-900 text-white font-semibold px-5 py-2.5 rounded-full text-sm transition-all shadow-md shadow-amber-800/20">
+                    Agendar Sessão
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="relative py-20 lg:py-32 overflow-hidden bg-gradient-to-b from-amber-50/50 to-stone-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                    <span class="inline-block bg-amber-100 text-amber-900 text-xs font-bold uppercase tracking-widest px-3.5 py-1.5 rounded-full">
+                        ✨ Saúde & Relaxamento Profundo
+                    </span>
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-stone-950 tracking-tight leading-tight">
+                        Recupere sua paz interior e <span class="text-amber-800">livre-se das dores</span> do corpo.
+                    </h1>
+                    <p class="text-lg text-stone-600 max-w-2xl mx-auto lg:mx-0">
+                        Alivie o estresse diário, elimine tensões musculares e recupere sua qualidade de vida através de técnicas profissionais de massoterapia adaptadas para o seu bem-estar.
+                    </p>
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-4">
+                        <a href="#cadastro" class="w-full sm:w-auto bg-emerald-600 hover:bg-emerald-700 text-white font-bold px-8 py-4 rounded-xl shadow-lg shadow-emerald-600/20 transition-all text-center flex items-center justify-center space-x-2">
+                            <span>Cadastrar e Agendar</span>
+                        </a>
+                        <a href="#tecnicas" class="w-full sm:w-auto bg-white hover:bg-stone-100 text-stone-800 border border-stone-300 font-semibold px-8 py-4 rounded-xl transition-all text-center">
+                            Conhecer Técnicas
+                        </a>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-5 flex justify-center">
+                    <div class="w-full max-w-md bg-white border border-stone-200 rounded-3xl p-6 sm:p-8 shadow-2xl relative">
+                        <div class="absolute -top-4 -right-4 bg-amber-800 text-white font-bold text-xs px-3.5 py-1.5 rounded-full shadow-md">
+                            100% Personalizado
+                        </div>
+                        <h3 class="font-bold text-xl text-stone-900 mb-2">Ambiente Acolhedor</h3>
+                        <p class="text-stone-500 text-sm mb-6">Músicas relaxantes, aromaterapia e total privacidade para o seu momento de autocuidado completo.</p>
+                        <div class="space-y-3">
+                            <div class="flex items-center space-x-3 text-sm text-stone-700 bg-stone-50 p-3.5 rounded-2xl border border-stone-100">
+                                <span class="w-3 h-3 rounded-full bg-emerald-600 flex-shrink-0"></span>
+                                <span class="font-medium">Alívio imediato de dores na coluna e ombros</span>
+                            </div>
+                            <div class="flex items-center space-x-3 text-sm text-stone-700 bg-stone-50 p-3.5 rounded-2xl border border-stone-100">
+                                <span class="w-3 h-3 rounded-full bg-emerald-600 flex-shrink-0"></span>
+                                <span class="font-medium">Redução comprovada da ansiedade e insônia</span>
+                            </div>
+                            <div class="flex items-center space-x-3 text-sm text-stone-700 bg-stone-50 p-3.5 rounded-2xl border border-stone-100">
+                                <span class="w-3 h-3 rounded-full bg-emerald-600 flex-shrink-0"></span>
+                                <span class="font-medium">Atendimento com hora marcada e sem espera</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BENEFÍCIOS -->
+    <section id="beneficios" class="py-20 bg-stone-100/60 border-t border-stone-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <span class="text-amber-800 text-xs font-bold uppercase tracking-wider">Por que fazer massoterapia?</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-stone-950 mt-1">Benefícios comprovados para sua saúde</h2>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-3xl border border-stone-200 shadow-sm">
+                    <div class="w-12 h-12 bg-emerald-100 text-emerald-800 rounded-2xl flex items-center justify-center font-bold text-xl mb-6">🌿</div>
+                    <h3 class="text-xl font-bold text-stone-900 mb-3">Redução do Estresse</h3>
+                    <p class="text-stone-600 text-sm leading-relaxed">Diminui os níveis de cortisol no sangue e estimula a liberação de endorfina, promovendo sensação de bem-estar duradoura.</p>
+                </div>
+                <div class="bg-white p-8 rounded-3xl border border-stone-200 shadow-sm">
+                    <div class="w-12 h-12 bg-amber-100 text-amber-900 rounded-2xl flex items-center justify-center font-bold text-xl mb-6">💆‍♀️</div>
+                    <h3 class="text-xl font-bold text-stone-900 mb-3">Alívio de Dores Crônicas</h3>
+                    <p class="text-stone-600 text-sm leading-relaxed">Solta nós musculares, melhora a flexibilidade e combate dores persistentes causadas por má postura ou longas horas sentado.</p>
+                </div>
+                <div class="bg-white p-8 rounded-3xl border border-stone-200 shadow-sm">
+                    <div class="w-12 h-12 bg-indigo-100 text-indigo-800 rounded-2xl flex items-center justify-center font-bold text-xl mb-6">🌙</div>
+                    <h3 class="text-xl font-bold text-stone-900 mb-3">Melhora do Sono</h3>
+                    <p class="text-stone-600 text-sm leading-relaxed">Relaxa o sistema nervoso central, facilitando adormecer mais rápido e garantindo um sono profundo e reparador.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TÉCNICAS / SERVIÇOS -->
+    <section id="tecnicas" class="py-20 bg-white border-t border-stone-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <span class="text-amber-800 text-xs font-bold uppercase tracking-wider">Nossos Tratamentos</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-stone-950 mt-1">Escolha a técnica ideal para o seu momento</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Card 1 -->
+                <div class="bg-stone-50 border border-stone-200 rounded-3xl p-8 hover:border-amber-800/50 transition-all flex flex-col justify-between shadow-sm">
+                    <div>
+                        <div class="w-12 h-12 bg-amber-100 text-amber-900 rounded-2xl flex items-center justify-center font-bold mb-6">01</div>
+                        <h3 class="text-xl font-bold text-stone-900 mb-3">Massagem Relaxante</h3>
+                        <p class="text-stone-600 text-sm leading-relaxed mb-6">Movimentos suaves e rítmicos que promovem o relaxamento profundo, eliminando o estresse físico e mental do dia a dia.</p>
+                    </div>
+                    <a href="#cadastro" onclick="selecionarTecnica('Massagem Relaxante')" class="text-amber-800 font-bold text-sm hover:underline flex items-center space-x-1">
+                        <span>Quero esta técnica &rarr;</span>
+                    </a>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="bg-stone-50 border border-stone-200 rounded-3xl p-8 hover:border-amber-800/50 transition-all flex flex-col justify-between shadow-sm">
+                    <div>
+                        <div class="w-12 h-12 bg-amber-100 text-amber-900 rounded-2xl flex items-center justify-center font-bold mb-6">02</div>
+                        <h3 class="text-xl font-bold text-stone-900 mb-3">Massagem Terapêutica</h3>
+                        <p class="text-stone-600 text-sm leading-relaxed mb-6">Foco total no alívio de dores crônicas, contraturas musculares profundas e correção de tensões localizadas (costas e pescoço).</p>
+                    </div>
+                    <a href="#cadastro" onclick="selecionarTecnica('Massagem Terapêutica')" class="text-amber-800 font-bold text-sm hover:underline flex items-center space-x-1">
+                        <span>Quero esta técnica &rarr;</span>
+                    </a>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="bg-stone-50 border border-stone-200 rounded-3xl p-8 hover:border-amber-800/50 transition-all flex flex-col justify-between shadow-sm">
+                    <div>
+                        <div class="w-12 h-12 bg-amber-100 text-amber-900 rounded-2xl flex items-center justify-center font-bold mb-6">03</div>
+                        <h3 class="text-xl font-bold text-stone-900 mb-3">Drenagem Linfática</h3>
+                        <p class="text-stone-600 text-sm leading-relaxed mb-6">Estimula o sistema linfático a eliminar o excesso de líquidos e toxinas, reduzindo o inchaço e melhorando a circulação sanguínea.</p>
+                    </div>
+                    <a href="#cadastro" onclick="selecionarTecnica('Drenagem Linfática')" class="text-amber-800 font-bold text-sm hover:underline flex items-center space-x-1">
+                        <span>Quero esta técnica &rarr;</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SOBRE MIM -->
+    <section id="sobre" class="py-20 bg-amber-50/40 border-t border-stone-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <div class="lg:col-span-5 space-y-4">
+                    <span class="text-amber-800 text-xs font-bold uppercase tracking-wider">Profissional Especializada</span>
+                    <h2 class="text-3xl font-extrabold text-stone-950">Conheça sua Massoterapeuta</h2>
+                    <p class="text-stone-600 leading-relaxed text-sm">
+                        Olá! Sou especialista em massoterapia clínica e holística com anos de dedicação ao cuidado humanizado. Meu objetivo é proporcionar um refúgio de paz onde você possa recarregar suas energias e viver com mais leveza.
+                    </p>
+                    <ul class="space-y-2 text-sm text-stone-700 font-medium pt-2">
+                        <li class="flex items-center space-x-2"><span>✅</span> <span>Formação técnica certificada em Terapias Corporais</span></li>
+                        <li class="flex items-center space-x-2"><span>✅</span> <span>Utilização exclusiva de óleos essenciais puros</span></li>
+                        <li class="flex items-center space-x-2"><span>✅</span> <span>Atendimento humanizado, ético e focado em resultados</span></li>
+                    </ul>
+                </div>
+                <div class="lg:col-span-7 bg-white p-8 sm:p-10 rounded-3xl border border-stone-200 shadow-xl">
+                    <blockquote class="text-stone-700 italic text-lg leading-relaxed mb-6">
+                        "O toque terapêutico tem o poder de silenciar a mente, acalmar o sistema nervoso e devolver ao corpo a capacidade natural de autocura."
+                    </blockquote>
+                    <div class="flex items-center space-x-4">
+                        <div class="w-14 h-14 bg-amber-800 rounded-full flex items-center justify-center text-white font-bold text-xl">EZ</div>
+                        <div>
+                            <div class="font-bold text-stone-900">Equipe Essência Zen</div>
+                            <div class="text-xs text-stone-500">Massoterapia & Bem-Estar</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- DEPOIMENTOS / AVALIAÇÕES -->
+    <section id="depoimentos" class="py-20 bg-white border-t border-stone-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <span class="text-amber-800 text-xs font-bold uppercase tracking-wider">Depoimentos</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-stone-950 mt-1">O que dizem nossos clientes</h2>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-stone-50 p-8 rounded-3xl border border-stone-200 flex flex-col justify-between">
+                    <p class="text-stone-600 text-sm italic mb-6">"Cheguei com dores terríveis na lombar e saí completamente renovada. O ambiente é um verdadeiro oásis de tranquilidade!"</p>
+                    <div>
+                        <div class="font-bold text-stone-900 text-sm">Mariana Silveira</div>
+                        <div class="text-xs text-amber-800">⭐⭐⭐⭐⭐</div>
+                    </div>
+                </div>
+                <div class="bg-stone-50 p-8 rounded-3xl border border-stone-200 flex flex-col justify-between">
+                    <p class="text-stone-600 text-sm italic mb-6">"A massagem relaxante é fantástica. Minha ansiedade diminuiu muito e consigo dormir muito melhor nas noites seguintes."</p>
+                    <div>
+                        <div class="font-bold text-stone-900 text-sm">Carlos Eduardo</div>
+                        <div class="text-xs text-amber-800">⭐⭐⭐⭐⭐</div>
+                    </div>
+                </div>
+                <div class="bg-stone-50 p-8 rounded-3xl border border-stone-200 flex flex-col justify-between">
+                    <p class="text-stone-600 text-sm italic mb-6">"Profissional extremamente cuidadosa, atenciosa e pontual. Recomendo de olhos fechados para quem busca qualidade de vida."</p>
+                    <div>
+                        <div class="font-bold text-stone-900 text-sm">Juliana Mendes</div>
+                        <div class="text-xs text-amber-800">⭐⭐⭐⭐⭐</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CADASTRO DE CLIENTES (INTEGRADO AO GOOGLE SHEETS) -->
+    <section id="cadastro" class="py-20 bg-amber-50/50 border-t border-stone-200">
+        <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-10">
+                <span class="text-amber-800 text-xs font-bold uppercase tracking-wider">Ficha Inicial</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-stone-950 mt-1">Cadastro de Clientes</h2>
+                <p class="text-stone-600 text-sm mt-2">
+                    Preencha seus dados para salvar seu perfil na nossa agenda e personalizar seu atendimento.
+                </p>
+            </div>
+
+            <form id="form-cadastro-cliente" class="bg-white border border-stone-200 rounded-3xl p-6 sm:p-10 shadow-xl space-y-6">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                    <div>
+                        <label for="nome" class="block text-sm font-bold text-stone-800 mb-2">Nome completo *</label>
+                        <input
+                            type="text"
+                            id="nome"
+                            name="nome"
+                            required
+                            placeholder="Ex.: Ana Paula Souza"
+                            class="w-full px-4 py-3 rounded-xl border border-stone-300 bg-stone-50 text-stone-900 text-sm focus:outline-none focus:ring-2 focus:ring-amber-800 focus:bg-white transition-all"
+                        >
+                    </div>
+
+                    <div>
+                        <label for="telefone" class="block text-sm font-bold text-stone-800 mb-2">WhatsApp / Telefone *</label>
+                        <input
+                            type="tel"
+                            id="telefone"
+                            name="telefone"
+                            required
+                            placeholder="(11) 99999-9999"
+                            class="w-full px-4 py-3 rounded-xl border border-stone-300 bg-stone-50 text-stone-900 text-sm focus:outline-none focus:ring-2 focus:ring-amber-800 focus:bg-white transition-all"
+                        >
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                    <div>
+                        <label for="email" class="block text-sm font-bold text-stone-800 mb-2">E-mail</label>
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="ana@exemplo.com"
+                            class="w-full px-4 py-3 rounded-xl border border-stone-300 bg-stone-50 text-stone-900 text-sm focus:outline-none focus:ring-2 focus:ring-amber-800 focus:bg-white transition-all"
+                        >
+                    </div>
+
+                    <div>
+                        <label for="data_nascimento" class="block text-sm font-bold text-stone-800 mb-2">Data de nascimento</label>
+                        <input
+                            type="date"
+                            id="data_nascimento"
+                            name="data_nascimento"
+                            class="w-full px-4 py-3 rounded-xl border border-stone-300 bg-stone-50 text-stone-900 text-sm focus:outline-none focus:ring-2 focus:ring-amber-800 focus:bg-white transition-all"
+                        >
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                    <div>
+                        <label for="tecnica" class="block text-sm font-bold text-stone-800 mb-2">Técnica de interesse *</label>
+                        <select
+                            id="tecnica"
+                            name="tecnica"
+                            required
+                            class="w-full px-4 py-3 rounded-xl border border-stone-300 bg-stone-50 text-stone-900 text-sm focus:outline-none focus:ring-2 focus:ring-amber-800 focus:bg-white transition-all"
+                        >
+                            <option value="">Selecione uma técnica</option>
+                            <option value="Massagem Relaxante">Massagem Relaxante</option>
+                            <option value="Massagem Terapêutica">Massagem Terapêutica</option>
+                            <option value="Drenagem Linfática">Drenagem Linfática</option>
+                            <option value="Avaliação / Indicação">Ainda não sei (quero avaliação)</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label for="preferencia_horario" class="block text-sm font-bold text-stone-800 mb-2">Preferência de período</label>
+                        <select
+                            id="preferencia_horario"
+                            name="preferencia_horario"
+                            class="w-full px-4 py-3 rounded-xl border border-stone-300 bg-stone-50 text-stone-900 text-sm focus:outline-none focus:ring-2 focus:ring-amber-800 focus:bg-white transition-all"
+                        >
+                            <option value="Manhã">Manhã</option>
+                            <option value="Tarde">Tarde</option>
+                            <option value="Noite">Noite</option>
+                            <option value="Flexível">Qualquer horário disponível</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div>
+                    <label for="observacoes" class="block text-sm font-bold text-stone-800 mb-2">Dores, restrições ou observações de saúde</label>
+                    <textarea
+                        id="observacoes"
+                        name="observacoes"
+                        rows="3"
+                        placeholder="Ex.: Tensão nos ombros, dor lombar, alergia a algum óleo essencial, gestação..."
+                        class="w-full px-4 py-3 rounded-xl border border-stone-300 bg-stone-50 text-stone-900 text-sm focus:outline-none focus:ring-2 focus:ring-amber-800 focus:bg-white transition-all"
+                    ></textarea>
+                </div>
+
+                <div class="flex items-start space-x-3">
+                    <input
+                        type="checkbox"
+                        id="lgpd"
+                        name="lgpd"
+                        required
+                        class="mt-1 w-4 h-4 rounded border-stone-300 text-amber-800 focus:ring-amber-800"
+                    >
+                    <label for="lgpd" class="text-xs text-stone-600 leading-relaxed">
+                        Concordo com o armazenamento dos meus dados para fins de cadastro, contato e preparação do atendimento de massoterapia.
+                    </label>
+                </div>
+
+                <div id="status-cadastro" class="hidden rounded-2xl p-4 text-sm font-medium"></div>
+
+                <button
+                    type="submit"
+                    id="btn-enviar-cadastro"
+                    class="w-full bg-amber-800 hover:bg-amber-900 disabled:opacity-60 text-white font-bold py-4 rounded-xl shadow-lg shadow-amber-800/20 transition-all"
+                >
+                    Salvar Cadastro
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- FAQ / DÚVIDAS FREQUENTES -->
+    <section id="faq" class="py-20 bg-stone-100/60 border-t border-stone-200">
+        <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <span class="text-amber-800 text-xs font-bold uppercase tracking-wider">Esclareça suas dúvidas</span>
+                <h2 class="text-3xl font-extrabold text-stone-950 mt-1">Perguntas Frequentes</h2>
+            </div>
+            <div class="space-y-4">
+                <div class="bg-white p-6 rounded-2xl border border-stone-200">
+                    <h3 class="font-bold text-stone-900 mb-2">Como faço para agendar um horário?</h3>
+                    <p class="text-stone-600 text-sm">Preencha o formulário de cadastro acima ou clique no botão de WhatsApp para falar diretamente e escolher o melhor horário disponível.</p>
+                </div>
+                <div class="bg-white p-6 rounded-2xl border border-stone-200">
+                    <h3 class="font-bold text-stone-900 mb-2">O que preciso levar para a sessão?</h3>
+                    <p class="text-stone-600 text-sm">Absolutamente nada! Todo o espaço é preparado com toalhas higienizadas, lençóis, música ambiente e óleos terapêuticos de alta qualidade.</p>
+                </div>
+                <div class="bg-white p-6 rounded-2xl border border-stone-200">
+                    <h3 class="font-bold text-stone-900 mb-2">Qual técnica é mais indicada para o meu caso?</h3>
+                    <p class="text-stone-600 text-sm">No início do atendimento conversamos brevemente sobre suas necessidades e dores atuais para recomendar o tratamento perfeito para você.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTATO / AGENDAMENTO RÁPIDO -->
+    <section id="contato" class="py-20 bg-amber-900 text-white">
+        <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-6">
+            <span class="text-amber-200 text-xs font-bold uppercase tracking-wider">Atendimento Exclusivo</span>
+            <h2 class="text-3xl sm:text-4xl font-extrabold">Pronto para cuidar da sua saúde e bem-estar?</h2>
+            <p class="text-amber-100 text-base max-w-xl mx-auto">
+                Clique no botão abaixo para falar diretamente conosco pelo WhatsApp, tirar dúvidas e garantir seu horário.
+            </p>
+            <div class="pt-4">
+                <a href="https://wa.me/5511999999999?text=Olá! Vim pelo site e gostaria de agendar um horário." target="_blank" rel="noreferrer" class="inline-block bg-emerald-500 hover:bg-emerald-400 text-stone-950 font-extrabold px-8 py-4 rounded-xl shadow-xl transition-all">
+                    Falar com a Massoterapeuta (WhatsApp)
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-stone-900 text-stone-400 py-12 border-t border-stone-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between text-sm">
+            <p>&copy; 2026 Essência Zen. Todos os direitos reservados.</p>
+            <p class="mt-4 sm:mt-0">Desenvolvido para sua saúde e qualidade de vida.</p>
+        </div>
+    </footer>
+
+    <script>
+        // URL do seu Web App do Google Apps Script
+        const GOOGLE_SHEETS_WEB_APP_URL = "https://script.google.com/macros/s/AKfycbwHQ7Mp2wklwxSu3ifzZXe4KPVn50qoTRln-2xG4JMrdWwLZJ43ik0Vsb3mQaX2aSzKhg/exec";
+
+        function selecionarTecnica(nomeTecnica) {
+            const selectTecnica = document.getElementById("tecnica");
+            if (selectTecnica) {
+                selectTecnica.value = nomeTecnica;
+            }
+        }
+
+        const formCadastro = document.getElementById("form-cadastro-cliente");
+        const statusBox = document.getElementById("status-cadastro");
+        const btnEnviar = document.getElementById("btn-enviar-cadastro");
+
+        function mostrarStatus(mensagem, tipo) {
+            statusBox.classList.remove(
+                "hidden",
+                "bg-emerald-50", "text-emerald-900", "border", "border-emerald-200",
+                "bg-red-50", "text-red-900", "border-red-200"
+            );
+            if (tipo === "sucesso") {
+                statusBox.classList.add("bg-emerald-50", "text-emerald-900", "border", "border-emerald-200");
+            } else {
+                statusBox.classList.add("bg-red-50", "text-red-900", "border", "border-red-200");
+            }
+            statusBox.textContent = mensagem;
+        }
+
+        formCadastro.addEventListener("submit", async function (event) {
+            event.preventDefault();
+
+            if (!GOOGLE_SHEETS_WEB_APP_URL || GOOGLE_SHEETS_WEB_APP_URL.includes("COLE_AQUI")) {
+                mostrarStatus("Configure a variável GOOGLE_SHEETS_WEB_APP_URL no código antes de enviar.", "erro");
+                return;
+            }
+
+            const dados = {
+                nome: document.getElementById("nome").value.trim(),
+                telefone: document.getElementById("telefone").value.trim(),
+                email: document.getElementById("email").value.trim(),
+                data_nascimento: document.getElementById("data_nascimento").value,
+                tecnica: document.getElementById("tecnica").value,
+                preferencia_horario: document.getElementById("preferencia_horario").value,
+                observacoes: document.getElementById("observacoes").value.trim(),
+                lgpd: document.getElementById("lgpd").checked ? "Sim" : "Não"
+            };
+
+            btnEnviar.disabled = true;
+            btnEnviar.textContent = "Salvando cadastro...";
+
+            try {
+                await fetch(GOOGLE_SHEETS_WEB_APP_URL, {
+                    method: "POST",
+                    mode: "no-cors",
+                    headers: {
+                        "Content-Type": "text/plain;charset=utf-8"
+                    },
+                    body: JSON.stringify(dados)
+                });
+
+                formCadastro.reset();
+                mostrarStatus("Cadastro enviado com sucesso! Se desejar, você também pode confirmar seu horário pelo WhatsApp.", "sucesso");
+            } catch (erro) {
+                mostrarStatus("Não foi possível enviar o cadastro agora. Tente novamente ou chame no WhatsApp.", "erro");
+            } finally {
+                btnEnviar.disabled = false;
+                btnEnviar.textContent = "Salvar Cadastro";
+            }
+        });
+    </script>
+
+</body>
+</html>
